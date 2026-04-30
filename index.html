@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cute Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800&family=Quicksand:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Setup Screen -->
+    <div class="container" id="setup-screen">
+        <h1>Welcome!</h1>
+        <p class="subtitle">Enter your names to start playing</p>
+
+        <div class="input-group">
+            <label for="player-x-name" class="label-x">Player X Name:</label>
+            <input type="text" id="player-x-name" maxlength="15">
+        </div>
+
+        <div class="input-group">
+            <label for="player-o-name" class="label-o">Player O Name:</label>
+            <input type="text" id="player-o-name" maxlength="15">
+        </div>
+
+        <button id="start-game">Start Game</button>
+    </div>
+
+    <!-- Game Screen -->
+    <div class="container hidden" id="game-screen">
+        <h1>Tic Tac Toe</h1>
+        <div class="status" id="status">Player's Turn</div>
+
+        <div class="main-content">
+            <div class="board-container">
+                <div class="board" id="board">
+                    <div class="cell" data-index="0"></div>
+                    <div class="cell" data-index="1"></div>
+                    <div class="cell" data-index="2"></div>
+                    <div class="cell" data-index="3"></div>
+                    <div class="cell" data-index="4"></div>
+                    <div class="cell" data-index="5"></div>
+                    <div class="cell" data-index="6"></div>
+                    <div class="cell" data-index="7"></div>
+                    <div class="cell" data-index="8"></div>
+                </div>
+                <div class="button-group">
+                    <button id="return-home">Home</button>
+                    <button id="reset">Play Again!</button>
+                </div>
+            </div>
+
+            <div class="history-panel">
+                <h2>Match History</h2>
+                <ul id="history-list">
+                    <li class="empty-history">No games played yet!</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
